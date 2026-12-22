@@ -47,5 +47,6 @@
     "@prisma/config": {
       "deepmerge-ts": "8.0.2"
     }
-  }
+  },
+  "packageManager": "npm@11.21.3"
 }
